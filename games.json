@@ -2,7 +2,7 @@
   "site": {
     "title": "只买不玩康复中心"
   },
-  "updated": "2026-10-19",
+  "updated": "2026-11-09",
   "games": [
     {
       "id": 70,
@@ -491,6 +491,25 @@
       ],
       "owners": [
         "老胡"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
+      "id": 8980,
+      "name": "Borderlands GOTY",
+      "cn": "无主之地",
+      "en": "Borderlands GOTY",
+      "aliases": [
+        "borderlands",
+        "无主之地"
+      ],
+      "series": "无主之地系列",
+      "tags": [
+        "无主之地"
+      ],
+      "owners": [
+        "ZZZ"
       ],
       "share": true,
       "exclude": ""
@@ -2621,7 +2640,8 @@
       "series": "",
       "tags": [],
       "owners": [
-        "ZZZ"
+        "ZZZ",
+        "木贰"
       ],
       "share": false,
       "exclude": ""
@@ -2674,6 +2694,20 @@
       "name": "Sacred 2 Gold",
       "cn": "圣域2+黄金版",
       "en": "Sacred 2 Gold",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
+      "id": 226100,
+      "name": "PixelJunk™ 浓浓宇宙汤",
+      "cn": "PixelJunk™ 浓浓宇宙汤",
+      "en": "PixelJunk™ Nom Nom Galaxy",
       "aliases": [],
       "series": "",
       "tags": [],
@@ -5199,7 +5233,7 @@
       "id": 337340,
       "name": "Finding Paradise《寻找天堂》",
       "cn": "Finding Paradise《寻找天堂》",
-      "en": "Finding Paradise《寻找天堂》",
+      "en": "Finding Paradise",
       "aliases": [
         "to-the-moon",
         "去月球",
@@ -5211,9 +5245,9 @@
         "去月球"
       ],
       "owners": [
-        "小寒"
+        "老梁"
       ],
-      "share": false,
+      "share": true,
       "exclude": ""
     },
     {
@@ -5511,7 +5545,8 @@
       "series": "彩虹六号系列",
       "tags": [],
       "owners": [
-        "ZZZ"
+        "ZZZ",
+        "老梁"
       ],
       "share": false,
       "exclude": ""
@@ -6049,6 +6084,7 @@
       "series": "",
       "tags": [],
       "owners": [
+        "木贰",
         "老梁"
       ],
       "share": false,
@@ -7551,7 +7587,8 @@
       "series": "",
       "tags": [],
       "owners": [
-        "ZZZ"
+        "ZZZ",
+        "木贰"
       ],
       "share": false,
       "exclude": ""
@@ -8930,7 +8967,8 @@
       "series": "",
       "tags": [],
       "owners": [
-        "ZZZ"
+        "ZZZ",
+        "木贰"
       ],
       "share": false,
       "exclude": ""
@@ -10581,6 +10619,20 @@
       "exclude": ""
     },
     {
+      "id": 698670,
+      "name": "Scorn",
+      "cn": "蔑视",
+      "en": "Scorn",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "木贰"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
       "id": 698780,
       "name": "Doki Doki Literature Club",
       "cn": "心跳文学部",
@@ -10853,6 +10905,25 @@
       "exclude": ""
     },
     {
+      "id": 729040,
+      "name": "Borderlands GOTY Enhanced",
+      "cn": "无主之地年度版",
+      "en": "Borderlands GOTY Enhanced",
+      "aliases": [
+        "borderlands",
+        "无主之地"
+      ],
+      "series": "无主之地系列",
+      "tags": [
+        "无主之地"
+      ],
+      "owners": [
+        "ZZZ"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
       "id": 732370,
       "name": "Juicy Realm",
       "cn": "恶果之地",
@@ -11026,7 +11097,8 @@
       "series": "",
       "tags": [],
       "owners": [
-        "ZZZ"
+        "ZZZ",
+        "木贰"
       ],
       "share": false,
       "exclude": ""
@@ -11286,7 +11358,8 @@
       "series": "",
       "tags": [],
       "owners": [
-        "ZZZ"
+        "ZZZ",
+        "木贰"
       ],
       "share": false,
       "exclude": ""
@@ -14396,7 +14469,8 @@
       "series": "命运系列",
       "tags": [],
       "owners": [
-        "ZZZ"
+        "ZZZ",
+        "木贰"
       ],
       "share": false,
       "exclude": ""
@@ -14842,6 +14916,20 @@
       "name": "荒野之地2: 新大陆 / Wild Terra 2: New Lands",
       "cn": "荒野之地2: 新大陆 / Wild Terra 2: New Lands",
       "en": "Wild Terra 2: New Lands",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
+      "id": 1135300,
+      "name": "King's Bounty II",
+      "cn": "国王的恩赐2",
+      "en": "King's Bounty II",
       "aliases": [],
       "series": "",
       "tags": [],
@@ -15567,7 +15655,7 @@
       "id": 1182620,
       "name": "Impostor Factory《影子工厂》",
       "cn": "Impostor Factory《影子工厂》",
-      "en": "Impostor Factory《影子工厂》",
+      "en": "Impostor Factory",
       "aliases": [
         "to-the-moon",
         "去月球",
@@ -15579,9 +15667,9 @@
         "去月球"
       ],
       "owners": [
-        "小寒"
+        "老梁"
       ],
-      "share": false,
+      "share": true,
       "exclude": ""
     },
     {
@@ -15805,6 +15893,8 @@
       "series": "",
       "tags": [],
       "owners": [
+        "ZZZ",
+        "木贰",
         "老梁"
       ],
       "share": false,
@@ -16008,6 +16098,8 @@
       "series": "",
       "tags": [],
       "owners": [
+        "ZZZ",
+        "木贰",
         "老梁"
       ],
       "share": false,
@@ -16323,7 +16415,7 @@
     },
     {
       "id": 1238810,
-      "name": "《战地风云 5》",
+      "name": "战地风云 5",
       "cn": "《战地风云 5》",
       "en": "《战地风云 5》",
       "aliases": [
@@ -17075,6 +17167,7 @@
       "series": "",
       "tags": [],
       "owners": [
+        "ZZZ",
         "老梁"
       ],
       "share": false,
@@ -17476,7 +17569,8 @@
       "series": "",
       "tags": [],
       "owners": [
-        "老胡"
+        "老胡",
+        "老梁"
       ],
       "share": true,
       "exclude": ""
@@ -18916,6 +19010,7 @@
       "series": "",
       "tags": [],
       "owners": [
+        "木贰",
         "老梁"
       ],
       "share": false,
@@ -19216,7 +19311,7 @@
     },
     {
       "id": 1517290,
-      "name": "《战地风云™ 2042》",
+      "name": "战地风云™ 2042",
       "cn": "《战地风云™ 2042》",
       "en": "《战地风云™ 2042》",
       "aliases": [
@@ -20479,7 +20574,8 @@
       "series": "",
       "tags": [],
       "owners": [
-        "ZZZ"
+        "ZZZ",
+        "木贰"
       ],
       "share": false,
       "exclude": ""
@@ -21790,7 +21886,8 @@
         "使命召唤"
       ],
       "owners": [
-        "ZZZ"
+        "ZZZ",
+        "木贰"
       ],
       "share": false,
       "exclude": ""
@@ -22059,6 +22156,20 @@
       "tags": [],
       "owners": [
         "木贰"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
+      "id": 1967430,
+      "name": "Ghost Trick: Phantom Detective",
+      "cn": "幽灵诡计",
+      "en": "Ghost Trick: Phantom Detective",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
       ],
       "share": true,
       "exclude": ""
@@ -22672,7 +22783,8 @@
       "series": "",
       "tags": [],
       "owners": [
-        "ZZZ"
+        "ZZZ",
+        "木贰"
       ],
       "share": false,
       "exclude": ""
@@ -22748,7 +22860,8 @@
       "series": "",
       "tags": [],
       "owners": [
-        "ZZZ"
+        "ZZZ",
+        "木贰"
       ],
       "share": false,
       "exclude": ""
@@ -23087,6 +23200,7 @@
       "series": "",
       "tags": [],
       "owners": [
+        "木贰",
         "老梁"
       ],
       "share": false,
@@ -23147,7 +23261,7 @@
       "id": 2159210,
       "name": "Just a To the Moon Series Beach Episode 《去月球系列海滩特别篇》",
       "cn": "Just a To the Moon Series Beach Episode 《去月球系列海滩特别篇》",
-      "en": "Just a To the Moon Series Beach Episode 《去月球系列海滩特别篇》",
+      "en": "Just a To the Moon Series Beach Episode",
       "aliases": [
         "to-the-moon",
         "去月球",
@@ -23158,9 +23272,9 @@
         "去月球"
       ],
       "owners": [
-        "小寒"
+        "老梁"
       ],
-      "share": false,
+      "share": true,
       "exclude": ""
     },
     {
@@ -23441,7 +23555,8 @@
       "series": "全境封锁系列",
       "tags": [],
       "owners": [
-        "ZZZ"
+        "ZZZ",
+        "老梁"
       ],
       "share": false,
       "exclude": ""
@@ -23691,7 +23806,9 @@
       "series": "",
       "tags": [],
       "owners": [
-        "木贰"
+        "ZZZ",
+        "木贰",
+        "老梁"
       ],
       "share": false,
       "exclude": ""
@@ -23740,6 +23857,7 @@
       "series": "",
       "tags": [],
       "owners": [
+        "ZZZ",
         "老梁"
       ],
       "share": false,
@@ -24260,7 +24378,8 @@
       "series": "",
       "tags": [],
       "owners": [
-        "ZZZ"
+        "ZZZ",
+        "老梁"
       ],
       "share": true,
       "exclude": ""
@@ -25708,6 +25827,7 @@
       "series": "",
       "tags": [],
       "owners": [
+        "ZZZ",
         "老梁"
       ],
       "share": false,
@@ -25778,6 +25898,7 @@
       "series": "",
       "tags": [],
       "owners": [
+        "ZZZ",
         "老梁"
       ],
       "share": false,
@@ -25844,6 +25965,20 @@
       "tags": [],
       "owners": [
         "ZZZ"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
+      "id": 3265700,
+      "name": "吸血鬼爬行者: 屠戮地牢的吸血鬼幸存者",
+      "cn": "吸血鬼爬行者: 屠戮地牢的吸血鬼幸存者",
+      "en": "Vampire Crawlers",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
       ],
       "share": true,
       "exclude": ""
@@ -25928,6 +26063,20 @@
       "tags": [],
       "owners": [
         "小寒"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
+      "id": 3399960,
+      "name": "悠哉钓鱼",
+      "cn": "悠哉钓鱼",
+      "en": "Fish to Dish: Idle Sushi",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
       ],
       "share": true,
       "exclude": ""
@@ -26460,6 +26609,20 @@
       "name": "竞拍之王",
       "cn": "竞拍之王",
       "en": "BidKing",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
+      "id": 4160210,
+      "name": "The Artisan of Glimmith",
+      "cn": "The Artisan of Glimmith",
+      "en": "The Artisan of Glimmith",
       "aliases": [],
       "series": "",
       "tags": [],
