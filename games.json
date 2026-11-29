@@ -2,7 +2,7 @@
   "site": {
     "title": "只买不玩康复中心"
   },
-  "updated": "2026-11-09",
+  "updated": "2026-11-29",
   "games": [
     {
       "id": 70,
@@ -3234,7 +3234,7 @@
     },
     {
       "id": 247080,
-      "name": "Crypt of the NecroDancer",
+      "name": "节奏地牢",
       "cn": "节奏地牢",
       "en": "Crypt of the NecroDancer",
       "aliases": [
@@ -6536,7 +6536,7 @@
     },
     {
       "id": 410890,
-      "name": "Higurashi When They Cry Hou - Ch.2 Watanagashi",
+      "name": "寒蝉鸣泣之时 第二章 棉流篇",
       "cn": "寒蝉鸣泣之时：绵流",
       "en": "Higurashi When They Cry Hou - Ch.2 Watanagashi",
       "aliases": [
@@ -13733,6 +13733,23 @@
       "exclude": ""
     },
     {
+      "id": 1029690,
+      "name": "狙击精英5",
+      "cn": "狙击精英5",
+      "en": "Sniper Elite 5",
+      "aliases": [
+        "sniper-elite",
+        "狙击精英"
+      ],
+      "series": "狙击精英系列",
+      "tags": [],
+      "owners": [
+        "ZZZ"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
       "id": 1030210,
       "name": "Torchlight III",
       "cn": "火炬之光3",
@@ -15543,6 +15560,20 @@
       "exclude": ""
     },
     {
+      "id": 1173220,
+      "name": "Bleak Faith: Forsaken",
+      "cn": "Bleak Faith: Forsaken",
+      "en": "Bleak Faith: Forsaken",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "小寒"
+      ],
+      "share": false,
+      "exclude": ""
+    },
+    {
       "id": 1174180,
       "name": "Red Dead Redemption 2",
       "cn": "荒野大镖客：救赎2",
@@ -16041,6 +16072,20 @@
       "exclude": ""
     },
     {
+      "id": 1216710,
+      "name": "全网公敌",
+      "cn": "全网公敌",
+      "en": "Cyber Manhunt",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
       "id": 1217060,
       "name": "枪火重生",
       "cn": "枪火重生",
@@ -16198,6 +16243,20 @@
       "tags": [],
       "owners": [
         "小寒"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
+      "id": 1227650,
+      "name": "波兰球：编年史",
+      "cn": "波兰球：编年史",
+      "en": "Bang-On Balls: Chronicles",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
       ],
       "share": true,
       "exclude": ""
@@ -17556,6 +17615,20 @@
       "tags": [],
       "owners": [
         "木贰"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
+      "id": 1324780,
+      "name": "Easy Red 2",
+      "cn": "易红2",
+      "en": "Easy Red 2",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
       ],
       "share": true,
       "exclude": ""
@@ -19936,6 +20009,20 @@
       "exclude": ""
     },
     {
+      "id": 1608230,
+      "name": "Planet of Lana",
+      "cn": "拉娜的星球",
+      "en": "Planet of Lana",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
       "id": 1608450,
       "name": "地狱仆从",
       "cn": "地狱仆从",
@@ -21138,7 +21225,8 @@
       "series": "",
       "tags": [],
       "owners": [
-        "木贰"
+        "木贰",
+        "老梁"
       ],
       "share": false,
       "exclude": ""
@@ -21941,6 +22029,24 @@
       "exclude": ""
     },
     {
+      "id": 1941540,
+      "name": "四海兄弟：故乡",
+      "cn": "四海兄弟：故乡",
+      "en": "Mafia: The Old Country",
+      "aliases": [
+        "mafia",
+        "黑手党",
+        "四海兄弟"
+      ],
+      "series": "黑手党系列",
+      "tags": [],
+      "owners": [
+        "ZZZ"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
       "id": 1942280,
       "name": "土豆兄弟(Brotato)",
       "cn": "土豆兄弟(Brotato)",
@@ -22578,6 +22684,44 @@
       "tags": [],
       "owners": [
         "ZZZ"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
+      "id": 2058180,
+      "name": "审判之眼：死神的遗言 Remastered",
+      "cn": "审判之眼：死神的遗言 Remastered",
+      "en": "Judgment",
+      "aliases": [
+        "yakuza",
+        "如龙",
+        "人中之龙",
+        "审判之眼"
+      ],
+      "series": "人中之龙系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
+      "id": 2058190,
+      "name": "审判之逝：湮灭的记忆",
+      "cn": "审判之逝：湮灭的记忆",
+      "en": "Lost Judgment",
+      "aliases": [
+        "yakuza",
+        "如龙",
+        "人中之龙",
+        "审判之逝"
+      ],
+      "series": "人中之龙系列",
+      "tags": [],
+      "owners": [
+        "老胡"
       ],
       "share": true,
       "exclude": ""
@@ -23977,6 +24121,20 @@
       "exclude": ""
     },
     {
+      "id": 2361770,
+      "name": "超级忍 反攻的斩击",
+      "cn": "超级忍 反攻的斩击",
+      "en": "SHINOBI: Art of Vengeance",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
       "id": 2365810,
       "name": "Pseudoregalia",
       "cn": "Pseudoregalia",
@@ -24228,6 +24386,20 @@
       "exclude": ""
     },
     {
+      "id": 2414920,
+      "name": "僵尸禁地:露西",
+      "cn": "僵尸禁地:露西",
+      "en": "No zombie land: Lucy",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "ZZZ"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
       "id": 2419090,
       "name": "STAR WARS™: Bounty Hunter™",
       "cn": "星球大战：赏金猎人",
@@ -24395,6 +24567,20 @@
         "逐星之旅"
       ],
       "series": "深空梦里人系列",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
+      "id": 2448570,
+      "name": "暴力摩托™：30 周年纪念版",
+      "cn": "暴力摩托™：30 周年纪念版",
+      "en": "Road Rash™: 30th Anniversary Edition",
+      "aliases": [],
+      "series": "",
       "tags": [],
       "owners": [
         "老梁"
@@ -25135,6 +25321,20 @@
       "name": "开拍！电视制作物语 (TV Studio Story)",
       "cn": "开拍！电视制作物语 (TV Studio Story)",
       "en": "TV Studio Story",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "ZZZ"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
+      "id": 2737070,
+      "name": "Crime Simulator",
+      "cn": "犯罪模拟器",
+      "en": "Crime Simulator",
       "aliases": [],
       "series": "",
       "tags": [],
@@ -26535,6 +26735,20 @@
       "exclude": ""
     },
     {
+      "id": 3885750,
+      "name": "Sudoku-X",
+      "cn": "Sudoku-X",
+      "en": "Sudoku-X",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "ZZZ"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
       "id": 3892760,
       "name": "君临传奇",
       "cn": "君临传奇",
@@ -26647,6 +26861,20 @@
       "exclude": ""
     },
     {
+      "id": 4209920,
+      "name": "不问凡尘",
+      "cn": "不问凡尘",
+      "en": "World Apart",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": ""
+    },
+    {
       "id": 4212210,
       "name": "魔王城物语 (Demon Castle Story)",
       "cn": "魔王城物语 (Demon Castle Story)",
@@ -26747,6 +26975,20 @@
       "tags": [],
       "owners": [
         "小寒"
+      ],
+      "share": false,
+      "exclude": ""
+    },
+    {
+      "id": 4773970,
+      "name": "龙王传奇",
+      "cn": "龙王传奇",
+      "en": "龙王传奇",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
       ],
       "share": false,
       "exclude": ""
