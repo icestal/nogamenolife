@@ -2,7 +2,7 @@
   "site": {
     "title": "只买不玩康复中心"
   },
-  "updated": "2026-12-12",
+  "updated": "2026-12-21",
   "games": [
     {
       "id": 70,
@@ -657,6 +657,23 @@
       "exclude": "0"
     },
     {
+      "id": 13500,
+      "name": "Prince of Persia: Warrior Within",
+      "cn": "波斯王子：武者之心",
+      "en": "Prince of Persia: Warrior Within",
+      "aliases": [
+        "prince-of-persia",
+        "波斯王子"
+      ],
+      "series": "波斯王子系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 13520,
       "name": "Far Cry",
       "cn": "孤岛惊魂",
@@ -669,6 +686,40 @@
       "tags": [],
       "owners": [
         "ZZZ"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 13530,
+      "name": "Prince of Persia: The Two Thrones",
+      "cn": "波斯王子3：王者无双",
+      "en": "Prince of Persia: The Two Thrones",
+      "aliases": [
+        "prince-of-persia",
+        "波斯王子"
+      ],
+      "series": "波斯王子系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 13600,
+      "name": "Prince of Persia: The Sands of Time",
+      "cn": "波斯王子：时之砂",
+      "en": "Prince of Persia: The Sands of Time",
+      "aliases": [
+        "prince-of-persia",
+        "波斯王子"
+      ],
+      "series": "波斯王子系列",
+      "tags": [],
+      "owners": [
+        "老胡"
       ],
       "share": true,
       "exclude": "0"
@@ -777,6 +828,23 @@
       "tags": [],
       "owners": [
         "ZZZ"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 19980,
+      "name": "Prince of Persia",
+      "cn": "波斯王子",
+      "en": "Prince of Persia",
+      "aliases": [
+        "prince-of-persia",
+        "波斯王子"
+      ],
+      "series": "波斯王子系列",
+      "tags": [],
+      "owners": [
+        "老胡"
       ],
       "share": true,
       "exclude": "0"
@@ -1086,6 +1154,23 @@
         "老胡",
         "ZZZ",
         "老梁"
+      ],
+      "share": false,
+      "exclude": ""
+    },
+    {
+      "id": 33320,
+      "name": "Prince of Persia: The Forgotten Sands",
+      "cn": "波斯王子5：遗忘之沙",
+      "en": "Prince of Persia: The Forgotten Sands",
+      "aliases": [
+        "prince-of-persia",
+        "波斯王子"
+      ],
+      "series": "波斯王子系列",
+      "tags": [],
+      "owners": [
+        "老胡"
       ],
       "share": false,
       "exclude": ""
@@ -4672,6 +4757,20 @@
       "exclude": "0"
     },
     {
+      "id": 312560,
+      "name": "Xanadu Next",
+      "cn": "迷城的国度",
+      "en": "Xanadu Next",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 312610,
       "name": "METAL SLUG X",
       "cn": "合金弹头X",
@@ -5271,6 +5370,42 @@
       "exclude": "0"
     },
     {
+      "id": 340170,
+      "name": "FINAL FANTASY TYPE-0 HD",
+      "cn": "最终幻想：零式HD",
+      "en": "FINAL FANTASY TYPE-0 HD",
+      "aliases": [
+        "final-fantasy",
+        "ff",
+        "最终幻想"
+      ],
+      "series": "最终幻想系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 345350,
+      "name": "LIGHTNING RETURNS: FINAL FANTASY XIII",
+      "cn": "最终幻想13：雷霆归来",
+      "en": "LIGHTNING RETURNS: FINAL FANTASY XIII",
+      "aliases": [
+        "final-fantasy",
+        "ff",
+        "最终幻想"
+      ],
+      "series": "最终幻想系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 345660,
       "name": "RIDE: Game",
       "cn": "极速骑行",
@@ -5414,6 +5549,20 @@
       "owners": [
         "ZZZ",
         "木贰"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 351970,
+      "name": "Tales of Zestiria",
+      "cn": "情热传说",
+      "en": "Tales of Zestiria",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
       ],
       "share": true,
       "exclude": "0"
@@ -5601,6 +5750,24 @@
       "exclude": ""
     },
     {
+      "id": 359870,
+      "name": "FINAL FANTASY X/X-2 HD Remaster",
+      "cn": "最终幻想X/X-2+高清重制版",
+      "en": "FINAL FANTASY X/X-2 HD Remaster",
+      "aliases": [
+        "final-fantasy",
+        "ff",
+        "最终幻想"
+      ],
+      "series": "最终幻想系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 360430,
       "name": "《四海兄弟 III：最终版》",
       "cn": "《四海兄弟 III：最终版》",
@@ -5644,6 +5811,20 @@
       "tags": [],
       "owners": [
         "木贰"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 361420,
+      "name": "ASTRONEER",
+      "cn": "异星探险家",
+      "en": "ASTRONEER",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
       ],
       "share": true,
       "exclude": "0"
@@ -5906,6 +6087,20 @@
       ],
       "share": false,
       "exclude": ""
+    },
+    {
+      "id": 372360,
+      "name": "Tales of Symphonia",
+      "cn": "仙乐传说",
+      "en": "Tales of Symphonia",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 373420,
@@ -6261,6 +6456,23 @@
       ],
       "share": true,
       "exclude": ""
+    },
+    {
+      "id": 392110,
+      "name": "ENDLESS Space™ 2",
+      "cn": "无尽空间2",
+      "en": "ENDLESS Space™ 2",
+      "aliases": [
+        "endless",
+        "无尽空间"
+      ],
+      "series": "ENDLESS系列",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 392160,
@@ -8256,6 +8468,7 @@
       "series": "",
       "tags": [],
       "owners": [
+        "老胡",
         "ZZZ",
         "老梁"
       ],
@@ -8422,6 +8635,20 @@
       ],
       "share": true,
       "exclude": ""
+    },
+    {
+      "id": 535930,
+      "name": "双点医院",
+      "cn": "双点医院",
+      "en": "双点医院",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 538680,
@@ -8620,6 +8847,24 @@
       ],
       "share": false,
       "exclude": ""
+    },
+    {
+      "id": 552700,
+      "name": "WORLD OF FINAL FANTASY",
+      "cn": "最终幻想世界",
+      "en": "WORLD OF FINAL FANTASY",
+      "aliases": [
+        "final-fantasy",
+        "ff",
+        "最终幻想"
+      ],
+      "series": "最终幻想系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 553420,
@@ -9267,6 +9512,24 @@
       "exclude": ""
     },
     {
+      "id": 595520,
+      "name": "FINAL FANTASY XII THE ZODIAC AGE",
+      "cn": "最终幻想12：黄道纪元",
+      "en": "FINAL FANTASY XII THE ZODIAC AGE",
+      "aliases": [
+        "final-fantasy",
+        "ff",
+        "最终幻想"
+      ],
+      "series": "最终幻想系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 597180,
       "name": "旧世界 Old World",
       "cn": "旧世界 Old World",
@@ -9522,6 +9785,20 @@
       "exclude": "0"
     },
     {
+      "id": 612880,
+      "name": "Wolfenstein II: The New Colossus",
+      "cn": "德军总部2：新巨像",
+      "en": "Wolfenstein II: The New Colossus",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 613100,
       "name": "房产达人",
       "cn": "房产达人",
@@ -9545,6 +9822,7 @@
       "series": "",
       "tags": [],
       "owners": [
+        "老胡",
         "小寒"
       ],
       "share": true,
@@ -9990,6 +10268,7 @@
       "series": "",
       "tags": [],
       "owners": [
+        "老胡",
         "木贰"
       ],
       "share": true,
@@ -10987,6 +11266,20 @@
       "exclude": ""
     },
     {
+      "id": 738540,
+      "name": "Tales of Vesperia: Definitive Edition",
+      "cn": "薄暮传说：终极版",
+      "en": "Tales of Vesperia: Definitive Edition",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 739630,
       "name": "Phasmophobia 恐鬼症",
       "cn": "Phasmophobia 恐鬼症",
@@ -11718,6 +12011,20 @@
       "tags": [],
       "owners": [
         "ZZZ"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 803980,
+      "name": "Plane Mechanic Simulator",
+      "cn": "飞机机械师模拟器",
+      "en": "Plane Mechanic Simulator",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
       ],
       "share": true,
       "exclude": "0"
@@ -12475,6 +12782,26 @@
       "exclude": ""
     },
     {
+      "id": 886820,
+      "name": "Nelke & the Legendary Alchemists ~Ateliers of the New World~",
+      "cn": "奈尔克与传说的炼金术士们：新大地之炼金工房",
+      "en": "Nelke & the Legendary Alchemists ~Ateliers of the New World~",
+      "aliases": [
+        "atelier",
+        "炼金工房",
+        "奈尔克"
+      ],
+      "series": "炼金工房系列",
+      "tags": [
+        "炼金工房"
+      ],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 892420,
       "name": "懒人修仙传",
       "cn": "懒人修仙传",
@@ -12512,6 +12839,20 @@
       "tags": [],
       "owners": [
         "木贰"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 893180,
+      "name": "Catherine Classic",
+      "cn": "凯瑟琳",
+      "en": "Catherine Classic",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
       ],
       "share": true,
       "exclude": "0"
@@ -12687,6 +13028,7 @@
         "刺客信条"
       ],
       "owners": [
+        "老胡",
         "ZZZ",
         "木贰"
       ],
@@ -12905,6 +13247,66 @@
       "exclude": "0"
     },
     {
+      "id": 936160,
+      "name": "萝乐娜的炼金工房 ～亚兰德之炼金术士～ DX",
+      "cn": "萝乐娜的炼金工房 ～亚兰德之炼金术士～ DX",
+      "en": "萝乐娜的炼金工房 ～亚兰德之炼金术士～ DX",
+      "aliases": [
+        "atelier",
+        "炼金工房",
+        "亚兰德"
+      ],
+      "series": "炼金工房系列",
+      "tags": [
+        "炼金工房"
+      ],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 936180,
+      "name": "托托莉的炼金工房 ～亚兰德之炼金术士2～ DX",
+      "cn": "托托莉的炼金工房 ～亚兰德之炼金术士2～ DX",
+      "en": "托托莉的炼金工房 ～亚兰德之炼金术士2～ DX",
+      "aliases": [
+        "atelier",
+        "炼金工房",
+        "亚兰德"
+      ],
+      "series": "炼金工房系列",
+      "tags": [
+        "炼金工房"
+      ],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 936190,
+      "name": "梅露露的炼金工房 ～亚兰德之炼金术士3～ DX",
+      "cn": "梅露露的炼金工房 ～亚兰德之炼金术士3～ DX",
+      "en": "梅露露的炼金工房 ～亚兰德之炼金术士3～ DX",
+      "aliases": [
+        "atelier",
+        "炼金工房",
+        "亚兰德"
+      ],
+      "series": "炼金工房系列",
+      "tags": [
+        "炼金工房"
+      ],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 937310,
       "name": "Infinitode 2",
       "cn": "Infinitode 2",
@@ -13061,6 +13463,20 @@
       ],
       "share": true,
       "exclude": ""
+    },
+    {
+      "id": 952540,
+      "name": "Romancing SaGa 3™",
+      "cn": "浪漫沙加3",
+      "en": "Romancing SaGa 3™",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 953490,
@@ -13858,6 +14274,20 @@
       "exclude": ""
     },
     {
+      "id": 1034860,
+      "name": "冒險奇譚高畫質重製版",
+      "cn": "冒險奇譚高畫質重製版",
+      "en": "冒險奇譚高畫質重製版",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 1034940,
       "name": "Higurashi When They Cry Hou - Ch.7 Minagoroshi",
       "cn": "Higurashi When They Cry Hou - Ch.7 Minagoroshi",
@@ -14187,6 +14617,20 @@
       "exclude": "0"
     },
     {
+      "id": 1054490,
+      "name": "WINGSPAN (展翅翱翔)",
+      "cn": "WINGSPAN (展翅翱翔)",
+      "en": "WINGSPAN (展翅翱翔)",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 1054800,
       "name": "变量 - Variables",
       "cn": "变量 - Variables",
@@ -14210,6 +14654,20 @@
       "tags": [],
       "owners": [
         "木贰"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 1056960,
+      "name": "Wolfenstein: Youngblood",
+      "cn": "德军总部：新血脉",
+      "en": "Wolfenstein: Youngblood",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
       ],
       "share": true,
       "exclude": "0"
@@ -14537,6 +14995,20 @@
       ],
       "share": false,
       "exclude": ""
+    },
+    {
+      "id": 1086940,
+      "name": "博德之门3",
+      "cn": "博德之门3",
+      "en": "博德之门3",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 1088790,
@@ -14889,6 +15361,20 @@
       ],
       "share": true,
       "exclude": ""
+    },
+    {
+      "id": 1118200,
+      "name": "People Playground",
+      "cn": "People Playground",
+      "en": "People Playground",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 1119730,
@@ -17481,6 +17967,23 @@
       "exclude": ""
     },
     {
+      "id": 1295510,
+      "name": "勇者斗恶龙XI S 寻觅逝去的时光 - Definitive Edition",
+      "cn": "勇者斗恶龙XI S 寻觅逝去的时光 - Definitive Edition",
+      "en": "勇者斗恶龙XI S 寻觅逝去的时光 - Definitive Edition",
+      "aliases": [
+        "dragon-quest",
+        "勇者斗恶龙"
+      ],
+      "series": "勇者斗恶龙系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 1295730,
       "name": "Leveling up girls in another world",
       "cn": "Leveling up girls in another world",
@@ -18211,6 +18714,24 @@
       "exclude": "0"
     },
     {
+      "id": 1358700,
+      "name": "STRANGER OF PARADISE FINAL FANTASY ORIGIN",
+      "cn": "天堂的异乡人：最终幻想起源",
+      "en": "STRANGER OF PARADISE FINAL FANTASY ORIGIN",
+      "aliases": [
+        "final-fantasy",
+        "ff",
+        "最终幻想"
+      ],
+      "series": "最终幻想系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 1361210,
       "name": "战锤40K：暗潮",
       "cn": "战锤40K：暗潮",
@@ -18477,6 +18998,20 @@
       "exclude": "0"
     },
     {
+      "id": 1392960,
+      "name": "牧场物语 橄榄镇与希望的大地",
+      "cn": "牧场物语 橄榄镇与希望的大地",
+      "en": "牧场物语 橄榄镇与希望的大地",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 1406020,
       "name": "Sakura Succubus 3",
       "cn": "Sakura Succubus 3",
@@ -18599,6 +19134,20 @@
       ],
       "share": true,
       "exclude": ""
+    },
+    {
+      "id": 1425000,
+      "name": "无尽爱丽丝",
+      "cn": "无尽爱丽丝",
+      "en": "无尽爱丽丝",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 1426210,
@@ -18841,6 +19390,20 @@
       ],
       "share": true,
       "exclude": ""
+    },
+    {
+      "id": 1446650,
+      "name": "BRAVELY DEFAULT II",
+      "cn": "勇气默示录2",
+      "en": "BRAVELY DEFAULT II",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 1446780,
@@ -19606,6 +20169,57 @@
       "exclude": "0"
     },
     {
+      "id": 1536070,
+      "name": "仙剑奇侠传三",
+      "cn": "仙剑奇侠传三",
+      "en": "仙剑奇侠传三",
+      "aliases": [
+        "chinese-paladin",
+        "仙剑"
+      ],
+      "series": "仙剑奇侠传系列",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 1536080,
+      "name": "仙剑奇侠传三外传·问情篇",
+      "cn": "仙剑奇侠传三外传·问情篇",
+      "en": "仙剑奇侠传三外传·问情篇",
+      "aliases": [
+        "chinese-paladin",
+        "仙剑"
+      ],
+      "series": "仙剑奇侠传系列",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 1538460,
+      "name": "仙剑奇侠传二",
+      "cn": "仙剑奇侠传二",
+      "en": "仙剑奇侠传二",
+      "aliases": [
+        "chinese-paladin",
+        "仙剑"
+      ],
+      "series": "仙剑奇侠传系列",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 1543030,
       "name": "仙剑奇侠传七",
       "cn": "仙剑奇侠传七",
@@ -20096,6 +20710,24 @@
       ],
       "share": true,
       "exclude": ""
+    },
+    {
+      "id": 1608070,
+      "name": "CRISIS CORE –FINAL FANTASY VII– REUNION",
+      "cn": "最终幻想7：核心危机+重聚",
+      "en": "CRISIS CORE –FINAL FANTASY VII– REUNION",
+      "aliases": [
+        "final-fantasy",
+        "ff",
+        "最终幻想"
+      ],
+      "series": "最终幻想系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 1608230,
@@ -20786,6 +21418,34 @@
       "exclude": "0"
     },
     {
+      "id": 1732180,
+      "name": "怠惰的怪兽公主不想工作",
+      "cn": "怠惰的怪兽公主不想工作",
+      "en": "怠惰的怪兽公主不想工作",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 1732190,
+      "name": "零 ～濡鸦之巫女～",
+      "cn": "零 ～濡鸦之巫女～",
+      "en": "零 ～濡鸦之巫女～",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 1737340,
       "name": "通神榜",
       "cn": "通神榜",
@@ -20794,7 +21454,8 @@
       "series": "",
       "tags": [],
       "owners": [
-        "木贰"
+        "木贰",
+        "老梁"
       ],
       "share": true,
       "exclude": "0"
@@ -21235,6 +21896,23 @@
       ],
       "share": true,
       "exclude": ""
+    },
+    {
+      "id": 1817190,
+      "name": "Marvel's Spider-Man: Miles Morales",
+      "cn": "蜘蛛侠：迈尔斯·墨拉莱斯",
+      "en": "Marvel's Spider-Man: Miles Morales",
+      "aliases": [
+        "marvel",
+        "漫威"
+      ],
+      "series": "漫威系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 1817230,
@@ -21720,6 +22398,20 @@
       "exclude": ""
     },
     {
+      "id": 1895880,
+      "name": "瑞奇与叮当 时空跳转",
+      "cn": "瑞奇与叮当 时空跳转",
+      "en": "瑞奇与叮当 时空跳转",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 1899060,
       "name": "化妆镜～黄金之梦",
       "cn": "化妆镜～黄金之梦",
@@ -22046,6 +22738,20 @@
       "tags": [],
       "owners": [
         "ZZZ"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 1937500,
+      "name": "学园构想家",
+      "cn": "学园构想家",
+      "en": "学园构想家",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
       ],
       "share": true,
       "exclude": "0"
@@ -22818,6 +23524,20 @@
       "exclude": "0"
     },
     {
+      "id": 2059210,
+      "name": "衔尾：龙之铃",
+      "cn": "衔尾：龙之铃",
+      "en": "衔尾：龙之铃",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 2059660,
       "name": "Cavern of Dreams",
       "cn": "梦幻洞窟",
@@ -23399,6 +24119,20 @@
       "exclude": "0"
     },
     {
+      "id": 2130460,
+      "name": "零 ～月蚀的假面～",
+      "cn": "零 ～月蚀的假面～",
+      "en": "零 ～月蚀的假面～",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 2132850,
       "name": "Rabbit and Steel",
       "cn": "兔子与钢铁",
@@ -23738,6 +24472,20 @@
       "exclude": ""
     },
     {
+      "id": 2215430,
+      "name": "Ghost of Tsushima导演剪辑版",
+      "cn": "Ghost of Tsushima导演剪辑版",
+      "en": "Ghost of Tsushima导演剪辑版",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 2218400,
       "name": "贪婪大地",
       "cn": "贪婪大地",
@@ -23916,6 +24664,20 @@
       "exclude": "0"
     },
     {
+      "id": 2273420,
+      "name": "管理员的窥视",
+      "cn": "管理员的窥视",
+      "en": "管理员的窥视",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 2273430,
       "name": "苍翼：混沌效应",
       "cn": "苍翼：混沌效应",
@@ -23958,6 +24720,20 @@
       "exclude": ""
     },
     {
+      "id": 2289720,
+      "name": "暴食的怪兽公主：惑星美食之旅",
+      "cn": "暴食的怪兽公主：惑星美食之旅",
+      "en": "暴食的怪兽公主：惑星美食之旅",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 2290180,
       "name": "极限国度",
       "cn": "极限国度",
@@ -23975,6 +24751,20 @@
       ],
       "share": false,
       "exclude": ""
+    },
+    {
+      "id": 2291680,
+      "name": "傲慢的怪兽公主与名侦探使魔",
+      "cn": "傲慢的怪兽公主与名侦探使魔",
+      "en": "傲慢的怪兽公主与名侦探使魔",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 2291850,
@@ -24745,6 +25535,20 @@
       "exclude": ""
     },
     {
+      "id": 2458860,
+      "name": "夏色四叶草",
+      "cn": "夏色四叶草",
+      "en": "夏色四叶草",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 2459750,
       "name": "幻日夜羽 - 蜃景努玛梓 -",
       "cn": "幻日夜羽 - 蜃景努玛梓 -",
@@ -25220,6 +26024,20 @@
       "exclude": ""
     },
     {
+      "id": 2639100,
+      "name": "Inari",
+      "cn": "Inari",
+      "en": "Inari",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 2646050,
       "name": "Sakura Isekai Adventure",
       "cn": "Sakura Isekai Adventure",
@@ -25495,7 +26313,8 @@
       "series": "漫威系列",
       "tags": [],
       "owners": [
-        "ZZZ"
+        "ZZZ",
+        "老梁"
       ],
       "share": false,
       "exclude": ""
@@ -25848,6 +26667,34 @@
       "exclude": "0"
     },
     {
+      "id": 2959650,
+      "name": "勃起勇者与哈尔法斯的恶魔",
+      "cn": "勃起勇者与哈尔法斯的恶魔",
+      "en": "勃起勇者与哈尔法斯的恶魔",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 2962480,
+      "name": "异世界情趣用品店",
+      "cn": "异世界情趣用品店",
+      "en": "异世界情趣用品店",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 2983250,
       "name": "AIR",
       "cn": "AIR",
@@ -25974,6 +26821,7 @@
         "刺客信条"
       ],
       "owners": [
+        "老胡",
         "ZZZ"
       ],
       "share": false,
@@ -26241,6 +27089,34 @@
       ],
       "share": false,
       "exclude": ""
+    },
+    {
+      "id": 3225060,
+      "name": "甜蜜魅魔之家",
+      "cn": "甜蜜魅魔之家",
+      "en": "甜蜜魅魔之家",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 3236900,
+      "name": "重生酒馆",
+      "cn": "重生酒馆",
+      "en": "重生酒馆",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 3240220,
@@ -26669,10 +27545,66 @@
       "exclude": "0"
     },
     {
+      "id": 3717330,
+      "name": "人中之龙 极",
+      "cn": "人中之龙 极",
+      "en": "人中之龙 极",
+      "aliases": [
+        "yakuza",
+        "如龙",
+        "人中之龙"
+      ],
+      "series": "人中之龙系列",
+      "tags": [
+        "人中之龙"
+      ],
+      "owners": [
+        "老胡",
+        "ZZZ"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 3717340,
+      "name": "人中之龙 极２",
+      "cn": "人中之龙 极２",
+      "en": "人中之龙 极２",
+      "aliases": [
+        "yakuza",
+        "如龙",
+        "人中之龙"
+      ],
+      "series": "人中之龙系列",
+      "tags": [
+        "人中之龙"
+      ],
+      "owners": [
+        "老胡",
+        "ZZZ"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 3729550,
       "name": "堆叠妖怪",
       "cn": "堆叠妖怪",
       "en": "Stackmon",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 3734680,
+      "name": "我只是想让她们都幸福",
+      "cn": "我只是想让她们都幸福",
+      "en": "我只是想让她们都幸福",
       "aliases": [],
       "series": "",
       "tags": [],
@@ -26924,6 +27856,20 @@
       ],
       "share": true,
       "exclude": "0"
+    },
+    {
+      "id": 3956320,
+      "name": "艾诺迪亚4",
+      "cn": "艾诺迪亚4",
+      "en": "艾诺迪亚4",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "小寒"
+      ],
+      "share": false,
+      "exclude": ""
     },
     {
       "id": 4115450,
