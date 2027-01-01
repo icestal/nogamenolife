@@ -2,7 +2,7 @@
   "site": {
     "title": "只买不玩康复中心"
   },
-  "updated": "2026-12-21",
+  "updated": "2027-01-01",
   "games": [
     {
       "id": 70,
@@ -1102,7 +1102,8 @@
       "series": "",
       "tags": [],
       "owners": [
-        "木贰"
+        "木贰",
+        "老梁"
       ],
       "share": true,
       "exclude": "0"
@@ -3370,6 +3371,24 @@
       "exclude": "0"
     },
     {
+      "id": 248610,
+      "name": "Door Kickers",
+      "cn": "破门而入",
+      "en": "Door Kickers",
+      "aliases": [
+        "door-kickers",
+        "破门而入",
+        "门卫"
+      ],
+      "series": "破门而入系列",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 248820,
       "name": "Risk of Rain (2013)",
       "cn": "雨中冒险",
@@ -4990,6 +5009,20 @@
         "蒸汽世界"
       ],
       "series": "SteamWorld系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 322290,
+      "name": "Gurumin: A Monstrous Adventure",
+      "cn": "咕噜小天使：怪物历险记",
+      "en": "Gurumin: A Monstrous Adventure",
+      "aliases": [],
+      "series": "",
       "tags": [],
       "owners": [
         "老胡"
@@ -7291,6 +7324,20 @@
       ],
       "share": false,
       "exclude": ""
+    },
+    {
+      "id": 434650,
+      "name": "Lost Castle",
+      "cn": "失落城堡",
+      "en": "Lost Castle",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 435120,
@@ -10275,6 +10322,23 @@
       "exclude": "0"
     },
     {
+      "id": 637670,
+      "name": "圣剑传说2 SECRET of MANA",
+      "cn": "圣剑传说2 SECRET of MANA",
+      "en": "圣剑传说2 SECRET of MANA",
+      "aliases": [
+        "mana",
+        "圣剑传说"
+      ],
+      "series": "圣剑传说系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 638000,
       "name": "当滑雪升降机发生了故障",
       "cn": "当滑雪升降机发生了故障",
@@ -10816,6 +10880,24 @@
       "tags": [],
       "owners": [
         "ZZZ"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 686200,
+      "name": "破门而入：行动小队",
+      "cn": "破门而入：行动小队",
+      "en": "破门而入：行动小队",
+      "aliases": [
+        "door-kickers",
+        "破门而入",
+        "门卫"
+      ],
+      "series": "破门而入系列",
+      "tags": [],
+      "owners": [
+        "老梁"
       ],
       "share": true,
       "exclude": "0"
@@ -11595,6 +11677,20 @@
       "tags": [],
       "owners": [
         "木贰"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 757300,
+      "name": "墨池镇",
+      "cn": "墨池镇",
+      "en": "墨池镇",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
       ],
       "share": true,
       "exclude": "0"
@@ -13166,6 +13262,23 @@
       "exclude": "0"
     },
     {
+      "id": 924980,
+      "name": "圣剑传说3 TRIALS of MANA",
+      "cn": "圣剑传说3 TRIALS of MANA",
+      "en": "圣剑传说3 TRIALS of MANA",
+      "aliases": [
+        "mana",
+        "圣剑传说"
+      ],
+      "series": "圣剑传说系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 930910,
       "name": "STEINS;GATE: Linear Bounded Phenogram",
       "cn": "命运石之门：线形拘束的表征图",
@@ -13200,6 +13313,20 @@
       ],
       "share": true,
       "exclude": "0"
+    },
+    {
+      "id": 933480,
+      "name": "Enderal: Forgotten Stories",
+      "cn": "恩达瑞尔：被遗忘的故事",
+      "en": "Enderal: Forgotten Stories",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": false,
+      "exclude": ""
     },
     {
       "id": 933820,
@@ -13964,6 +14091,20 @@
       ],
       "share": false,
       "exclude": ""
+    },
+    {
+      "id": 996580,
+      "name": "Spyro™ Reignited Trilogy",
+      "cn": "斯派罗烈焰重燃三合一",
+      "en": "Spyro™ Reignited Trilogy",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 996770,
@@ -14979,6 +15120,20 @@
       "exclude": "0"
     },
     {
+      "id": 1085510,
+      "name": "Garfield Kart - Furious Racing",
+      "cn": "加菲猫卡丁车：激情竞速",
+      "en": "Garfield Kart - Furious Racing",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 1085660,
       "name": "命运2",
       "cn": "命运2",
@@ -15198,8 +15353,8 @@
     },
     {
       "id": 1104660,
-      "name": "MO:Astray",
-      "cn": "细胞迷途",
+      "name": "MO: Astray 细胞迷途",
+      "cn": "MO: Astray 细胞迷途",
       "en": "MO:Astray",
       "aliases": [],
       "series": "",
@@ -16143,6 +16298,23 @@
       "exclude": ""
     },
     {
+      "id": 1175830,
+      "name": "圣剑传说 Legend of Mana",
+      "cn": "圣剑传说 Legend of Mana",
+      "en": "圣剑传说 Legend of Mana",
+      "aliases": [
+        "mana",
+        "圣剑传说"
+      ],
+      "series": "圣剑传说系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 1176710,
       "name": "星际小队 / Space Crew: Legendary Edition",
       "cn": "星际小队 / Space Crew: Legendary Edition",
@@ -16878,6 +17050,20 @@
       ],
       "share": false,
       "exclude": ""
+    },
+    {
+      "id": 1234430,
+      "name": "Ad Infinitum",
+      "cn": "循环往复",
+      "en": "Ad Infinitum",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 1235140,
@@ -18771,6 +18957,20 @@
       "exclude": "0"
     },
     {
+      "id": 1361510,
+      "name": "忍者龟：施莱德的复仇",
+      "cn": "忍者龟：施莱德的复仇",
+      "en": "忍者龟：施莱德的复仇",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 1364100,
       "name": "Lacuna – 黑暗科幻冒险",
       "cn": "Lacuna – 黑暗科幻冒险",
@@ -18924,6 +19124,20 @@
       "tags": [],
       "owners": [
         "木贰"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 1377890,
+      "name": "Professor Rubik’s Brain Fitness",
+      "cn": "鲁比克教授的头脑训练",
+      "en": "Professor Rubik’s Brain Fitness",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
       ],
       "share": true,
       "exclude": "0"
@@ -20827,6 +21041,20 @@
       "exclude": "0"
     },
     {
+      "id": 1627570,
+      "name": "勇敢小骑士",
+      "cn": "勇敢小骑士",
+      "en": "勇敢小骑士",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 1627720,
       "name": "Lies of P",
       "cn": "匹诺曹的谎言",
@@ -21446,6 +21674,41 @@
       "exclude": "0"
     },
     {
+      "id": 1732390,
+      "name": "那由多之轨迹：改",
+      "cn": "那由多之轨迹：改",
+      "en": "那由多之轨迹：改",
+      "aliases": [
+        "trails",
+        "轨迹",
+        "英雄传说",
+        "那由多之轨迹"
+      ],
+      "series": "轨迹系列",
+      "tags": [
+        "轨迹"
+      ],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 1737100,
+      "name": "Treasure of Nadia",
+      "cn": "Treasure of Nadia",
+      "en": "Treasure of Nadia",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 1737340,
       "name": "通神榜",
       "cn": "通神榜",
@@ -21498,6 +21761,23 @@
       "tags": [],
       "owners": [
         "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 1745310,
+      "name": "与经纪人恋爱是绝对禁止！",
+      "cn": "与经纪人恋爱是绝对禁止！",
+      "en": "与经纪人恋爱是绝对禁止！",
+      "aliases": [
+        "idol-hands",
+        "与经纪人恋爱"
+      ],
+      "series": "与经纪人恋爱是绝对禁止系列",
+      "tags": [],
+      "owners": [
+        "老胡"
       ],
       "share": true,
       "exclude": "0"
@@ -21585,6 +21865,20 @@
       "tags": [],
       "owners": [
         "木贰"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 1770600,
+      "name": "Long and Hard... Summer!",
+      "cn": "Long and Hard... Summer!",
+      "en": "Long and Hard... Summer!",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
       ],
       "share": true,
       "exclude": "0"
@@ -22412,6 +22706,23 @@
       "exclude": "0"
     },
     {
+      "id": 1898290,
+      "name": "LEGO® Bricktales",
+      "cn": "乐高：积木传说",
+      "en": "LEGO® Bricktales",
+      "aliases": [
+        "lego",
+        "乐高"
+      ],
+      "series": "LEGO乐高系列",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 1899060,
       "name": "化妆镜～黄金之梦",
       "cn": "化妆镜～黄金之梦",
@@ -22583,6 +22894,20 @@
       "tags": [],
       "owners": [
         "ZZZ"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 1921740,
+      "name": "蜡笔小新 风起云涌! 火焰的春日部快腿侠!!",
+      "cn": "蜡笔小新 风起云涌! 火焰的春日部快腿侠!!",
+      "en": "蜡笔小新 风起云涌! 火焰的春日部快腿侠!!",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
       ],
       "share": true,
       "exclude": "0"
@@ -23458,6 +23783,23 @@
       "exclude": "0"
     },
     {
+      "id": 2053940,
+      "name": "与经纪人恋爱是绝对禁止2",
+      "cn": "与经纪人恋爱是绝对禁止2",
+      "en": "与经纪人恋爱是绝对禁止2",
+      "aliases": [
+        "idol-hands",
+        "与经纪人恋爱"
+      ],
+      "series": "与经纪人恋爱是绝对禁止系列",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 2054800,
       "name": "灵犀出版社物语 (Magazine Mogul)",
       "cn": "灵犀出版社物语 (Magazine Mogul)",
@@ -24119,6 +24461,20 @@
       "exclude": "0"
     },
     {
+      "id": 2127010,
+      "name": "Handyman Legend 水管工传说",
+      "cn": "Handyman Legend 水管工传说",
+      "en": "Handyman Legend 水管工传说",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 2130460,
       "name": "零 ～月蚀的假面～",
       "cn": "零 ～月蚀的假面～",
@@ -24690,6 +25046,20 @@
       ],
       "share": true,
       "exclude": ""
+    },
+    {
+      "id": 2274980,
+      "name": "隔壁太太今天也独自一人 2",
+      "cn": "隔壁太太今天也独自一人 2",
+      "en": "隔壁太太今天也独自一人 2",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 2276930,
@@ -25749,6 +26119,23 @@
       "exclude": "0"
     },
     {
+      "id": 2513280,
+      "name": "索尼克×夏特 世代重启",
+      "cn": "索尼克×夏特 世代重启",
+      "en": "索尼克×夏特 世代重启",
+      "aliases": [
+        "sonic",
+        "索尼克"
+      ],
+      "series": "索尼克系列",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 2521380,
       "name": "Legacy of Kain™ Soul Reaver 1&2 Remastered",
       "cn": "凯恩的遗产：灵魂掠夺者1&2重制版",
@@ -26164,6 +26551,20 @@
       "exclude": ""
     },
     {
+      "id": 2690010,
+      "name": "Handyman Fantasy 水电工幻想",
+      "cn": "Handyman Fantasy 水电工幻想",
+      "en": "Handyman Fantasy 水电工幻想",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 2699690,
       "name": "Harmonia Full HD Edition",
       "cn": "Harmonia Full HD Edition",
@@ -26318,6 +26719,20 @@
       ],
       "share": false,
       "exclude": ""
+    },
+    {
+      "id": 2780710,
+      "name": "阿斯加德的陨落",
+      "cn": "阿斯加德的陨落",
+      "en": "阿斯加德的陨落",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
     },
     {
       "id": 2788150,
@@ -26946,6 +27361,20 @@
       "exclude": "0"
     },
     {
+      "id": 3097560,
+      "name": "Liar's Bar",
+      "cn": "骗子酒吧",
+      "en": "Liar's Bar",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 3103840,
       "name": "TCG Card Shop Simulator: Prologue",
       "cn": "TCG Card Shop Simulator: Prologue",
@@ -26998,6 +27427,20 @@
       "tags": [],
       "owners": [
         "ZZZ"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 3148160,
+      "name": "龙之歌：美食与冒险",
+      "cn": "龙之歌：美食与冒险",
+      "en": "龙之歌：美食与冒险",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
       ],
       "share": true,
       "exclude": "0"
@@ -27204,6 +27647,20 @@
       "tags": [],
       "owners": [
         "ZZZ"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 3336520,
+      "name": "Dinotica 恐龙小当家",
+      "cn": "Dinotica 恐龙小当家",
+      "en": "Dinotica 恐龙小当家",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
       ],
       "share": true,
       "exclude": "0"
@@ -27872,6 +28329,20 @@
       "exclude": ""
     },
     {
+      "id": 3995190,
+      "name": "Obsessed Lucy",
+      "cn": "Obsessed Lucy",
+      "en": "Obsessed Lucy",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 4115450,
       "name": "影之刃零",
       "cn": "影之刃零",
@@ -28019,6 +28490,20 @@
       "exclude": ""
     },
     {
+      "id": 4242290,
+      "name": "SPITE：拿下老板的妻子、妹妹和母亲",
+      "cn": "SPITE：拿下老板的妻子、妹妹和母亲",
+      "en": "SPITE：拿下老板的妻子、妹妹和母亲",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 4243380,
       "name": "挂机西游模拟器",
       "cn": "挂机西游模拟器",
@@ -28028,6 +28513,48 @@
       "tags": [],
       "owners": [
         "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 4299970,
+      "name": "催眠OL后宫",
+      "cn": "催眠OL后宫",
+      "en": "催眠OL后宫",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 4327380,
+      "name": "色欲出口 Exit Lust",
+      "cn": "色欲出口 Exit Lust",
+      "en": "色欲出口 Exit Lust",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 4405880,
+      "name": "月之冕",
+      "cn": "月之冕",
+      "en": "月之冕",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "小寒"
       ],
       "share": true,
       "exclude": "0"
@@ -28061,6 +28588,34 @@
       "exclude": "0"
     },
     {
+      "id": 4623570,
+      "name": "桌面破坏神：挂机ARPG",
+      "cn": "桌面破坏神：挂机ARPG",
+      "en": "桌面破坏神：挂机ARPG",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老梁"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 4677310,
+      "name": "我的秘密暑假 [ZXV-001]",
+      "cn": "我的秘密暑假 [ZXV-001]",
+      "en": "我的秘密暑假 [ZXV-001]",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
       "id": 4773970,
       "name": "龙王传奇",
       "cn": "龙王传奇",
@@ -28073,6 +28628,48 @@
       ],
       "share": false,
       "exclude": ""
+    },
+    {
+      "id": 4924510,
+      "name": "情欲合租屋 : 征服房东人妻、辣妹OL与肉感处女",
+      "cn": "情欲合租屋 : 征服房东人妻、辣妹OL与肉感处女",
+      "en": "情欲合租屋 : 征服房东人妻、辣妹OL与肉感处女",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 5075260,
+      "name": "极上人妻-盛夏派对",
+      "cn": "极上人妻-盛夏派对",
+      "en": "极上人妻-盛夏派对",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
+    },
+    {
+      "id": 5311990,
+      "name": "快乐快乐办公室",
+      "cn": "快乐快乐办公室",
+      "en": "快乐快乐办公室",
+      "aliases": [],
+      "series": "",
+      "tags": [],
+      "owners": [
+        "老胡"
+      ],
+      "share": true,
+      "exclude": "0"
     }
   ]
 }
